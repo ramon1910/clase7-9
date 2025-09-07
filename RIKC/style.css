@@ -1,0 +1,37 @@
+*{
+    box-sizing: border-box;
+margin: 0;
+padding: 0;
+}
+body{
+font-family: arial, sans-serif;
+background-color: aliceblue;
+color: aqua;
+line-height: 1.6;
+padding: 20px;
+display: flex;align-items: center;
+flex-direction: column;
+line-height: 1.6;
+}
+
+.contenedor {
+    display: grid;
+    gap: 20px;
+    padding: 10px;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1ft));
+    
+}
+
+.card {
+    background-color: aliceblue;
+    border-radius: 5px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0);
+    overflow: hidden;
+    padding: 15px;
+}
+
+img {
+    width: 100%;
+    border-radius: 10px;
+    object-fit: cover;
+}
